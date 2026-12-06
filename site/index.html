@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Имущество и доходи на политиците</title>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="#/" data-i18n="brand"></a>
+      <nav class="main">
+        <a href="#/" data-nav="rank" data-i18n="nav_rank"></a>
+        <a href="#/regions" data-nav="regions" data-i18n="nav_regions"></a>
+        <a href="#/outliers" data-nav="outliers" data-i18n="nav_outliers"></a>
+        <a href="#/about" data-nav="about" data-i18n="nav_about"></a>
+      </nav>
+      <div class="search" role="search">
+        <input id="q" type="search" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="qres">
+        <div id="qres" class="results hidden" role="listbox"></div>
+      </div>
+      <div class="toggles">
+        <div class="seg" id="curSeg" role="group" aria-label="Currency">
+          <button data-cur="EUR">€</button><button data-cur="BGN">лв.</button>
+        </div>
+        <div class="seg" id="langSeg" role="group" aria-label="Language">
+          <button data-lang="bg">БГ</button><button data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="app"><p class="muted">…</p></main>
+  <footer id="foot"></footer>
+  <div id="tip" class="hidden" role="tooltip"></div>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
