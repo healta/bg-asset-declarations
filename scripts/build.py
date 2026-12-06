@@ -530,7 +530,11 @@ def main() -> None:
     fx = json.loads((ROOT / "data" / "fx.json").read_text(encoding="utf-8"))["year_end_bgn_per_unit"]
     folders = json.loads((RAW / "folders.json").read_text(encoding="utf-8"))
     folder_order = {f["folder"]: i for i, f in enumerate(folders)}
-    manifest = json.loads((RAW / "manifest.json").read_text(encoding="utf-8"))
+    if (RAW / "manifest.json").exists():
+        manifest = json.loads((RAW / "manifest.json").read_text(encoding="utf-8"))
+    else:  # not in the repository (too large); it is a flat copy of the list files
+        from fetch import build_manifest
+        manifest = build_manifest()
 
     listings: dict[str, list[dict]] = collections.defaultdict(list)
     for r in manifest:

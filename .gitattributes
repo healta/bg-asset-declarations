@@ -1,2 +1,4 @@
 # Data built by scripts/build.py: stored as is (no line-ending conversion) and not shown in diffs
 site/data/** -text -diff
+# The register's files exactly as downloaded
+data/raw/** -text -diff

@@ -1,5 +1,9 @@
-# downloaded register (re-creatable with scripts/fetch.py)
-data/raw/
+# a flat copy of data/raw/lists, rebuilt by fetch.py and build.py (too large for GitHub)
+data/raw/manifest.json
+# download logs and partial files
+data/raw/*.log
+data/raw/failed.txt
+*.part
 __pycache__/
 *.pyc
 # reports written by build.py, fields.py and the tests

@@ -34,14 +34,15 @@ The downloaded declarations are untrusted input. Run Python with `-I` (isolated 
 
 ## Running
 
-The built site data (`site/data/`) is in the repository, so a fresh clone can show the site straight away:
+The repository holds the declarations as downloaded from the register on 2026-12-04 (`data/raw/`) and the site
+data built from them (`site/data/`), so a fresh clone can show the site straight away:
 
 ```powershell
 python -m http.server 8765 --bind 127.0.0.1 --directory site
 ```
 
-Then open http://127.0.0.1:8765/. To rebuild the data from the register, run these steps. Each step reads the
-output of the one before it.
+Then open http://127.0.0.1:8765/. To bring the data up to date, run these steps; `fetch.py decls` downloads only
+the declarations that are not in `data/raw/` yet. Each step reads the output of the one before it.
 
 ```powershell
 python -I -X utf8 scripts/fetch.py index       # the folder list and every list.xml index

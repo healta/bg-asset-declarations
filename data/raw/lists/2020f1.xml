@@ -1,0 +1,3715 @@
+<root>
+  <MainCategory>
+	<Category Name="Ежегодни декларации">
+      <Institution Name="Ежегодни декларации" Show="False">
+        <Person>
+          <Name>Александра Цветанова Савова</Name>
+          <Position>
+            <Name>член</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>872D2788-3E39-40F0-824C-131BA3CB0521.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>АЛЕКСАНДЪР КРЪСТЕВ ТРИЧКОВ</Name>
+          <Position>
+            <Name>ГЛАВЕН АРХИТЕКТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>58B0B46F-9C6D-4EC8-964B-0C7AA76C8A7D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Александър Петров Александров</Name>
+          <Position>
+            <Name>Народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A160FEBC-81D3-42E0-A426-EBB4867E1B2B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Алтимир Емилов Адамов</Name>
+          <Position>
+            <Name>народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E82C98B2-8A29-4D4F-BD3A-CB7ECF120D0C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ангел Борисов Къцов</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6BD71014-5C73-4CD1-BE30-963310055744.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ангел Николов Божинов</Name>
+          <Position>
+            <Name>Зам. Областен Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>876B8C4F-C932-498A-B576-6B23D8FC4413.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ангел Теофилов Гозманов</Name>
+          <Position>
+            <Name>Началник МБАЛ Пловдив</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0C028C60-4D18-491B-B726-D2EDBB6AEF43.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ангел Хараламбиев Пеев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E38D8DD4-1A82-4A8B-B100-2B14B4E3ED72.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+		<Person>
+		  <Name>АНДРЕЙ ПЪРВАНОВ МАРКОВ</Name>
+		  <Position>
+			<Name>Управител</Name>
+			<Declaration>
+			  <Sent>True</Sent>
+			  <xmlFile>D45B6552-33B2-401B-8101-5B73BC73A983.xml</xmlFile>
+			  <Title>Декларация</Title>
+			</Declaration>
+		  </Position>
+		</Person>
+        <Person>
+          <Name>Андреана Радева Атанасова</Name>
+          <Position>
+            <Name>заместник-министър</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0F611AEF-42B9-4316-91BD-2CA204E87343.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Андрей Димитров Андреев</Name>
+          <Position>
+            <Name>управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>DC1B06F3-9C6E-4061-9B31-5E40F1B88469.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Анелия Станчева Цонева</Name>
+          <Position>
+            <Name>директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2ACA5B82-ABB4-443F-B0B5-EAB2C7029AC1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Анита Костадинова Хандрулева</Name>
+          <Position>
+            <Name>Зам, ректор по НДиС</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9A4BBD90-6345-4E16-A71D-11EB8766B288.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Антоанета Костова Тонева-Георгиева</Name>
+          <Position>
+            <Name>главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F453CB8A-ED4D-4AAC-984C-BD6AD7038FFE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Антоанета Лазарова Лазарова</Name>
+          <Position>
+            <Name>главен аритект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>92428ACB-33FC-4274-87F8-3C84B521D94F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Антоанета Николова Георгиева</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>290F19E7-D579-4BD8-A713-D9A78C30A21F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Асен Емилов Белев</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D972989A-906E-4F43-B2CE-E64C87B29E96.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Атанас Алексиев Палигоров</Name>
+          <Position>
+            <Name>Заместник-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0920E3AF-52BE-4991-B04F-6385B5F4F864.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Атанас Благоев Тилев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>47A0F3D5-408C-4DE6-9AD7-4081FE945A8C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>АТАНАС БОЯНОВ КОЛЕВ</Name>
+          <Position>
+            <Name>КОМАНДИР НА ВОЕННО ФОРМИРОВАНИЕ 22790</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1FA0D264-18ED-4EFC-87B2-E35B9900B61D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>АТАНАС ГЕНОВ БАЛКАНСКИ</Name>
+          <Position>
+            <Name>КМЕТ НА ОБЩИНА</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>227B2466-3CD6-4A9B-B7E7-AD14FBBCBB14.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Атанас Христов Каймакчиев</Name>
+          <Position>
+            <Name>зам. изп. Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E1478038-7CF5-4844-88D3-C219B1BDF9C8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>БЕЙЗАТ САДЪК ЯХЯ</Name>
+          <Position>
+            <Name>ЧЛЕН НА УПРАВИТЕЛЕН СЪВЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E7BA4D2F-0415-4032-88DD-39868229F6D9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Бейсим Мехмед Мустафа</Name>
+          <Position>
+            <Name>Заместник Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B290ACE2-4B4D-4BDD-8C3D-624E50C1D3E3.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>БЕЙТИ МЮМЮН БЕКИР</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ НА ОбС  ИСПЕРИХ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>7B3596C5-2AE0-4A71-BD76-AFE2A73E3C71.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Богомил Данчов Станков</Name>
+          <Position>
+            <Name>общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2ACC61E1-23AC-44DF-A4B4-ABCA8AFDE8BD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Богомил Петров Бойчев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>599490C1-B79F-4AD2-8721-8CBD5F2A9B55.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Божидар Христов Момерин</Name>
+          <Position>
+            <Name>Зам. Изп. Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>ACE070FA-9EE1-41A7-B546-F777CDF5F624.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Бойко Георгиев Коруков</Name>
+          <Position>
+            <Name>изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>173BE863-D55C-4114-B7FD-D658F26F72FC.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Борис Георгиев Герасимов</Name>
+          <Position>
+            <Name>Ръководител на проект "Образование за утрешния ден"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>163FCE2A-553F-45A1-963C-C17E3671FAC5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Борис Иванов Гинчев</Name>
+          <Position>
+            <Name>началник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>90099952-BF39-446D-B828-16E31A625C15.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Борис Янакиев Тодоров</Name>
+          <Position>
+            <Name>изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4316E88D-48A7-4891-94A8-CEDDEEEF8C24.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Борислав Иванов Борисов</Name>
+          <Position>
+            <Name>народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>654DE20F-3FFD-4FB7-BB38-E778A8612852.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Борислава Борисова Найденова</Name>
+          <Position>
+            <Name>заместник-кмет "ХДСП"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4D256313-95D8-48C1-85D2-A4FD84670DFA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Боян Минков Иванов</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>ABD8313C-79E0-498C-AD90-032EDF0073D5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>БЮРХАН ИЛИЯЗОВ АБАЗОВ</Name>
+          <Position>
+            <Name>НАРОДЕН ПРЕДСТАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>58C5DD20-4213-4CCB-A8EE-492F128410B8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валентин Венциславов Ефтимов</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F4AF2AA6-84CB-4FC5-A61C-041822CC2663.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валентин Венциславов Христов</Name>
+          <Position>
+            <Name>Лекар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5B8B5463-A83F-4A22-AF39-2F5F7556DC2A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валентин Иванов Радев</Name>
+          <Position>
+            <Name>пенсионер</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BD798937-B52C-4232-ADE6-3F58093F8D94.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ВАЛЕНТИН ИЛИЕВ ЙОВЕВ</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК МИНИСТЪР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0C1617E0-A05D-4E9B-9ACA-1B90D5F5D7D4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валентин Крумов Стоичков</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0059BF16-2EF2-446F-B477-F76AA7266084.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валентин Методиев Велчев</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>17AAA399-207D-4A9C-B0B3-C5B77FC3067E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ВАЛЕНТИН НИКОЛОВ АНГЕЛОВ</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>718B4B9C-E87C-4E9A-BDB8-23B86D8FC8FF.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валентин Стефанов Василев</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>98E69CD3-BBFD-429D-AC17-654C253A8C96.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Валери Андреев Петков</Name>
+          <Position>
+            <Name>главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>688858DF-89DE-477F-95A8-B1DF3EB257EE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ваня Здравкова Антонова</Name>
+          <Position>
+            <Name>общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3FD080B8-A392-4EF8-BDB0-3C123DD39818.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ваня Панайотова Желева</Name>
+          <Position>
+            <Name>Заместник-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1E8FE751-FB5F-4691-A108-1C463CCED625.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ваня Стефанова Зунева</Name>
+          <Position>
+            <Name>Директор на областна дирекция</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>AB4AA062-1435-4E76-BE16-12F3EF31F3A6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васил Георгиев Грудев</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D89D546B-AE53-4C37-8543-660285EDA2BC.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васил Георгиев Маргин</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>99D53115-ECDF-44B9-BEA0-4A43B243B2B8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васил Лазаров Дамянов</Name>
+          <Position>
+            <Name>Председател на Общински съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6B1B53CE-2967-4181-A3D1-478825ABB62C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васил Лазаров Пуров</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C3B0FB84-1C6A-4980-A9B7-FBD0C3AB3D92.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васко Георгиев Василев</Name>
+          <Position>
+            <Name>Главен инспектор Дейност "Чистота"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5F9625E4-4F1F-423F-B779-0C8F1F428BCC.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васко Димитров Стоилков</Name>
+          <Position>
+            <Name>кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F91086D9-F6D6-4FD1-B267-5804C519BF79.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Венелин Весков Марков</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D0D02E01-5FA7-4D3B-864E-76E97D17617D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ВЕНЕЛИНА ФИЛИПОВА АТАНАСОВА</Name>
+          <Position>
+            <Name>ИЗПЪЛНИТЕЛЕН ДИРЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5DFAB21F-227E-425A-B719-EE63EB4BD1A6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Венцислав Митков Чолаков</Name>
+          <Position>
+            <Name>Член на управителен съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>70F89659-E89F-4457-ACDA-6C1ADA575A28.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Веселин Георгиев Чинов</Name>
+          <Position>
+            <Name>директор на дирекция "Административно и правно обслужване и управление на собствеността"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2B65C3EC-ECE7-4239-9354-5783245A2A9C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ВЕСЕЛИН ЗАПРЯНОВ НИКОЛОВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ НА ОБЩИНСКИ СЪВЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3842C677-D43F-47DE-BDBD-37A3F647CE19.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Веселин Тодоров Даскалов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A1EA1023-1601-42A7-8671-3156658E7793.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ВИКТОР ВАЛЕРИЕВ АПОСТОЛОВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3145C8F4-D252-463C-A406-6BDD4FDFBB9E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Виктория Григориева Грозева</Name>
+          <Position>
+            <Name>главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E8FF5C07-2E94-4930-89D7-6FD046A1932F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ВЛАДИМИР ВАСИЛЕВ АНДРЕЕВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3619EFE3-6CE1-4D42-8F1E-488DBEFE58C3.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Владислав Михайлов Владимиров</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5CCA5F59-BF47-42E8-A257-BA91CB9A634F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Вълчо Иванов Чолаков</Name>
+          <Position>
+            <Name>областен управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D8193CA6-FD51-4FEF-981E-B82E992C517F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Галя Илиева Василева</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D54B7484-E4D2-4E8E-A005-CB85F4C19B3A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Генади Александров Странджев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>85550B33-7111-43E2-8DB1-45164E73FA5F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Георги Александров Чакъров</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>917E44E3-1805-4E8B-8CFA-FA87CA39E50E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Георги Атанасов Чобанов</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0E41584D-B665-417F-871A-540630041B58.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Георги Иванов Георгиев</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D426D065-94CA-45DB-9023-4F8566A63798.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Георги Леонидов Пинелов</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>57AA138D-3DA1-4ACE-B4C2-E42BBECDDDB3.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ГЕОРГИ ПЕТРОВ ГЕОРГИЕВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FC4671CA-735D-4AF6-92C9-6A76ABB6C20D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ГЕОРГИ САШЕВ ГЕОРГИЕВ</Name>
+          <Position>
+            <Name>КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>125E91B2-41D0-4811-AF5F-735087BB70F3.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Георги Тенев Георгиев</Name>
+          <Position>
+            <Name>Началник на център за координация на щабния елемент за интегриране на цилите на НАТО</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>55B813C5-2610-49F2-A004-5AD1D5B43CB3.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Гергана Спасова Титюкова</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>58A86851-55CD-49D1-8764-8C5D774EA6BF.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Гошо Христов Грозев</Name>
+          <Position>
+            <Name>Изп. Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>40A3DBD9-0D42-43BB-A491-410D2120A460.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Груди Иванов Ангелов</Name>
+          <Position>
+            <Name>Началник на Военна Академия</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B29FF4EF-88F9-4D83-A234-27C97BFC343F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Давид Любенов Сукалински</Name>
+          <Position>
+            <Name>Заместник-председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>94F87FDC-65FC-44E1-A6BF-C31D903E04F6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Данаил Николов Николов</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>DFE83413-F5F4-48CE-91A7-B264743A5593.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Даниела Ангелова Маринова - Марчева</Name>
+          <Position>
+            <Name>Член на Висш съдебен съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A06AE32B-6FCB-4DED-AA6E-6D401058F120.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Даниела Димитрова Тодорова</Name>
+          <Position>
+            <Name>РЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6A49CD86-FF7F-4DD3-99FA-566C9FB4E88F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ДАНЧО ДИМИТРОВ ХАДЖИЕВ</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК ПРЕДСЕДАТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0C34BC97-23EE-4E87-BC16-DB4811ADE222.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Данчо Стефанов Русчев</Name>
+          <Position>
+            <Name>гл.Архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B49A2BD0-2DBA-47E3-AA8B-709A168CB758.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Даринка Иванова Иванова</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B9DD9144-7049-4CCE-AA67-1CF234AE0627.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ДЕЛИН ИВАНОВ ЗАПАРТОВ</Name>
+          <Position>
+            <Name>ГЛ.АРХИТЕКТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>EA9AD69D-67FA-403B-8834-7474CC2A9B20.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Денислав Емилов Костов</Name>
+          <Position>
+            <Name>Директор ОД/Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>70E3FB91-5D88-4D81-BF50-32C80414D3D8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Десислава Ангелова Тодорова</Name>
+          <Position>
+            <Name>Народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C3F20D3C-B20E-4FAD-B19E-F9253ACD3F95.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Десислава Николаева Марковска</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>10F9915D-F6A6-4ACF-94B3-6DCBE628D71A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Детелин Радославов Василев</Name>
+          <Position>
+            <Name>Кмет на Община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C2058209-5031-454F-A47B-3466DE773DAA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Деян Йорданов Димитров</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>280F5A69-E026-4B2A-911F-EE033BD5E446.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Диана Димитрова Овчарова</Name>
+          <Position>
+            <Name>кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>674D8D18-B71A-4FB6-BE51-C617DFEB2BAF.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Дико Иванов Иванов</Name>
+          <Position>
+            <Name>зам.-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4083B11C-0381-4B14-85A2-ECF2FC1C65BA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Дикран Бохос Бохосян</Name>
+          <Position>
+            <Name>началник ОО "АА" Ямбол</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>27A48F71-7AE8-4A49-8D71-088CCF27154E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ДИЛЯН СТЕФАНОВ МЛЪЗЕВ</Name>
+          <Position>
+            <Name>КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>48B36874-BC08-48AA-B8B5-14EE1A6882B9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димитър Ангелов Ермов</Name>
+          <Position>
+            <Name>управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A3F02DBA-4666-45C9-9ECF-E950C7E2C650.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ДИМИТЪР КОСТАДИНОВ БАЛТАДЖИЕВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ НА ОБЩИНСКИЯ СЪВЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>55445B27-5B93-4D2E-A22A-B1705214C386.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ДИМИТЪР КОСТАДИНОВ РУСКОВ</Name>
+          <Position>
+            <Name>председател на Общински съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>14BB3413-00FA-40E3-AEC9-DFCB5A560521.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димитър Петров Божилов</Name>
+          <Position>
+            <Name>Районен кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FC146785-49A1-42EF-B3D1-2A727E9618E7.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димитър Янев Комитов</Name>
+          <Position>
+            <Name>Регионалин Директор - РД"Охрана" - Бургас</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0F8E1755-BBD4-4324-A2AB-7BACD62D617F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димчо Атанасов Стойков</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>19EE0BBE-C10B-43D9-A5A5-347EFBEB2098.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димчо Василев Петров</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>49897111-1887-4E0C-B4A7-277BE2EFE119.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Дияна Колева Илиева</Name>
+          <Position>
+            <Name>Заместник -кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3461BE7A-DFF7-43BE-90E9-0C088C5BD8A0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Добрин Ненов Данев</Name>
+          <Position>
+            <Name>Народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>65E0C306-C6B3-47B5-8F9D-1D869D3E289A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Донка Георгиева Йорданова</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>7FC639B6-EAE2-4EF3-8BDF-46C78C602A5B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>д-р Нягол Минчев Няголов</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3E643FF7-15B3-4A09-99E7-EC74A429BB23.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Евгени Иванов Генов</Name>
+          <Position>
+            <Name>Директор дирекция ФСД</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>73FD0899-1058-430B-A96A-ED10FA61ADFA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Еда Бехчет Самиева</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>AE8B1C67-EA56-4C5A-AE38-1A73DBF04980.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ЕЛЕНА ХРИСТОВА ПИЩАЛОВА</Name>
+          <Position>
+            <Name>ГЛАВЕН АРХИТЕКТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2A2CC655-31C2-4C42-A910-59FA1E7A49E1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Елисавета Георгиева Палазова</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E3C92FD7-98A6-4AD4-AE68-243D1673F697.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Емел Мустафова Расимова</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>966623CA-8680-4116-B05A-1ACFC3C4EEF0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Емилия Владимирова Петрушева</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3DADD941-CBAC-40BB-8B97-75139BA6868A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Енчо Жеков Жеков</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FCB3FB75-9ABE-4A74-A311-903696E04647.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Живко Александров Алексиев</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6A2DF8B0-97B2-44C4-88ED-F00E0554FBEE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Живко Иванов Райчев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>CF68A13F-7118-47FC-910B-8B36534B7A78.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Запрян Йорданов Илиев</Name>
+          <Position>
+            <Name>ВПД Началник на Затвор гр. Пловдив</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>732E9778-EAD0-4168-84BA-4806D8951132.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Здравко Милков Маринов</Name>
+          <Position>
+            <Name>Заместник-председател на Български Червен Кръст</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>23C8EC31-3F3C-4036-9720-CF6D01A39804.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Зорка Асенова Димитрова</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0A3966D1-CDF3-42CE-9C2D-3E59BE26603A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Зорка Вихърова Маджарова</Name>
+          <Position>
+            <Name>Заместник кмет на община Баните</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B0EB6C37-9334-44CB-943B-BD76646A6CD0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Зорница Каменова Гочева</Name>
+          <Position>
+            <Name>Директор на дирекция "Обществени поръчки"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C3C4C141-ED22-4329-8CC7-2977EF7E2335.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ибрахим Мехмедов Ахмедов</Name>
+          <Position>
+            <Name>Председател на Общински съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F2F8C194-3AFD-4399-A0B1-115217AAC4CD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ивайло Асенов Моллов</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E6531B88-421A-422E-B2B6-84CF2FC77EEA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИВАЙЛО НИКОЛОВ ДИМИТРОВ</Name>
+          <Position>
+            <Name>ДИРЕКТОР РЗОК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1097A1B8-520C-4A67-8636-756E0C6F533C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ивайло Петров Симеонов</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F1A5DAA6-CD41-4585-ABD8-FB5D1D3C1696.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Борисов Шопов</Name>
+          <Position>
+            <Name>Заместник-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>017F914A-3A57-487B-A4A8-D50CB5B968E5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Василев Иванов</Name>
+          <Position>
+            <Name>командир</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FFE7EFF4-A7BE-4AB0-A2DF-ACCECC042C95.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Василев Стоянов</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>32A589CF-208C-420D-9E46-01BA4CCF5C5E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Венцеславов Анчев</Name>
+          <Position>
+            <Name>Генерален консул на Р България в Чикаго</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>83372797-8866-4990-8F0B-6DDCCDFD15DB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Веселинов Тодоров</Name>
+          <Position>
+            <Name>Директор РД "АА" - Враца</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9D9F7E5E-3239-4A83-860A-DF3EC63B10EE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИВАН ВЕСКОВ ВЕЛКОВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ ОБЩИНСКИ СЪВЕТ ЧУПРЕНЕ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9A648EB5-7326-4B1E-90F6-E210DC05C19B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Владков Кошутански</Name>
+          <Position>
+            <Name>Началник отдел</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>830BAD18-E8CE-4D79-AF83-C9A489356139.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИВАН ГЕОРГИЕВ ПЕТРОВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>8CE46C92-86A5-4304-903B-F74F8AB932B5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Димитров Костовски</Name>
+          <Position>
+            <Name>общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FBE0BAAD-DD8C-4BA9-9168-C8E18E825AC4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Евстатиев Иванов</Name>
+          <Position>
+            <Name>Заместник Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>183A2228-A8E4-412A-BE5E-759AA7B239BB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Йорданов Досев</Name>
+          <Position>
+            <Name>Член на Управителния Съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>880D14DE-2A87-410B-AF45-7EEDFB565F19.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Парушев Митев</Name>
+          <Position>
+            <Name>Председател на Общински съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>8811ED3E-1A2C-49F5-867C-705FB15F691F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Петков Георгиев</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4C16668B-8C23-4A4B-B2D9-9BDD3E82FC58.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Христов Барзин</Name>
+          <Position>
+            <Name>Кмет на Община Вълчедръм</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BBF7243B-6A76-4F57-8D5C-DF92989A4BA0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ивелина Маринова Колева</Name>
+          <Position>
+            <Name>Началник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>08F38807-9332-415E-93F6-331AF845AAF3.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИВО ГИЧЕВ СТАНЧЕВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0E267573-F3BF-4324-B9D1-7BB8F855A57D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иво Пенчев Пенчев</Name>
+          <Position>
+            <Name>общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3138DC3C-EB2D-4B22-921B-D8D7B1C6FD84.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИЗЕТ ИЗЕТ ШАБАН</Name>
+          <Position>
+            <Name>КМЕТ НА ОБЩИНА</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C79A0B94-96B9-49DB-9CC7-185E865A9AA4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИЛДЪЗ ИЛИЯЗОВА ЮНУС</Name>
+          <Position>
+            <Name>ОБЩИНСКИ СЪВЕТНИК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E1A05FCE-8EEC-4302-9D5E-10C8D46E140B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИЛИЯН ВАСИЛЕВ ДРАМАЛИЕВ</Name>
+          <Position>
+            <Name>ДИРЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A9E5C74A-6845-4E14-B5BE-50D3A3C57620.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИЛИЯН ВЕНКОВ ГЕОРГИЕВ</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>58C21CDC-9CE5-4A5B-A8CE-4F96EE667872.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Илиян Радев Костов</Name>
+          <Position>
+            <Name>заместник директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0ABDEDF7-0781-44E1-8A33-67DF0A14764B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Йордан Асенов Ставрев</Name>
+          <Position>
+            <Name>Заместник-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>10811DFA-9E49-4E59-B38E-43E6362D3AE6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Йордан Иванов Стайков</Name>
+          <Position>
+            <Name>управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>78F261E3-5A43-4D68-B5FC-31724561AC13.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Йорданка Георгиева Томова - Димова</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5575F0D7-8293-4F69-9E1A-DE30DD2932CB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ирена Видинова Петрова</Name>
+          <Position>
+            <Name>Член на НКК на БЧК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>EB9BAB0D-9496-4429-96F6-4E82A0B23879.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ирена Димова Първанова</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C5860FC2-F255-4458-A2DA-1A052C6A4587.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИРИНА ВИХРОВА МИШЕВА</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>CA5B1A11-4D1E-4772-B3AB-2A740F0F534E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ИСМАИЛ СЕЙДИЕВ МОЛЛОВ</Name>
+          <Position>
+            <Name>ДИРЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D62A64EB-9ED9-4AB9-BCD9-A834A910D414.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Калин Спасов Калинов</Name>
+          <Position>
+            <Name>Заместник-началник по учебната и научната част</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>56D463A3-7F86-4D66-95F9-6BA88EE6A237.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>КОНСТАНТИН ВЛАДИМИРОВ ПОПОВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0441035F-182E-45D6-8527-A92A03A09C0F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Константин Павлов Сапунджиев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C28CCB7B-484B-42E4-A096-7063EFB61BB9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Костадин Никифоров Шахов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>738200F1-A185-41BC-8F34-5942CDFD3D24.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Красен Кирилов Кралев</Name>
+          <Position>
+            <Name>Министър</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2AC6191C-79E4-495C-B19A-2CB550A800DE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Красимир Георгиев Витанов</Name>
+          <Position>
+            <Name>Член</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>94156C91-58F5-4C9E-8F6B-04D86078B1CC.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>КРАСИМИР МИЛАНОВ ЧАНГАЛОВ</Name>
+          <Position>
+            <Name>ОБЩИНСКИ СЪВЕТНИК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1C9C219E-000C-466B-9870-F873EAE04C60.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Красимир Симеонов Червилов</Name>
+          <Position>
+            <Name>Заместник областен управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D9C6A630-C6B4-4408-9DCC-D8BF73F3108F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Красимир Чавдаров Андонов</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F230F517-A066-4F35-80F1-6DC81B859CB6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>КРАСИМИРА КОЛЕВА ЧАХОВА</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B3CBB002-C587-4E61-AAB5-478243F1E65B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Кремен Владимиров Георгиев</Name>
+          <Position>
+            <Name>Член на Управителния съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>7370F0B3-310C-4B0A-B0A8-A9926C379344.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Лозан Георгиев Лозанов</Name>
+          <Position>
+            <Name>общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9B92B717-F428-4570-B35F-DB648DE247B2.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Любен Тончев Тончев</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3872A19C-8559-4F67-BFBB-8DA6D55A5FBA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Любомир Асенов Захариев</Name>
+          <Position>
+            <Name>заместник -кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3B9AE660-58B0-4DF5-B83B-8F1B523A3EF4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ЛЮБОМИР СПАСОВ ХРИСТОВ</Name>
+          <Position>
+            <Name>ОБЩИНСКИ СЪВЕТНИК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4222332C-11AF-4730-9657-3BB0F5A82CA6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАДЛЕНА ЦВЕТАНОВА БОЯДЖИЕВА-НИЧЕВА</Name>
+          <Position>
+            <Name>КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>467E5396-C0DF-4F07-A69F-4940D67188D4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАНОЛ ТРИФОНОВ ГЕНОВ</Name>
+          <Position>
+            <Name>народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5271270C-ECCC-441D-80B6-1896997CD166.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАРИАН ГЕОРГИЕВ ЦОНЕВ</Name>
+          <Position>
+            <Name>КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>885065B7-0BCE-4905-A276-72ED0EAB2C69.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАРИЙ КОСТАДИНОВ ГАДЖЕВ</Name>
+          <Position>
+            <Name>ДИРЕКТОР ДИРЕКЦИЯ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A80E6A2C-FC20-4F8F-A20A-37D713E5BC5D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Маринета Тодорова Йорданова</Name>
+          <Position>
+            <Name>Председател Общински съвет Полски Тръмбеш</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2A8DC3E4-15A1-4574-BDA7-EA26F25286CE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАРИЯ АНГЕЛОВА ХРИСТОСКОВА-ЯНКОВА</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>904F5536-D8EA-40E7-AF01-E8E1FA656B9B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Мария Асенова Добревска</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2CBB9E3B-B0A0-4618-B857-E859AAFE7A96.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Мария Петкова Грозева</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B2449CE8-E9BA-4A8B-A459-3A8E01F807D9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Мария Петрова Попова</Name>
+          <Position>
+            <Name>зам.кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3CF07B34-8925-45F0-8105-C9F6E601F4B0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАТЕЙ АСЕНОВ МАТЕЕВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A16DC138-5B77-459A-85AF-E7D832DF5C3E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Методи Вангелов Янков</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>23FCD31E-8018-42F5-982E-F69FBE514EDB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Мехидин Мехмедов Кадиров</Name>
+          <Position>
+            <Name>кмет на община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>21561782-34AF-4025-8830-B6515A42CE40.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Мехмед Хасан Мехмед</Name>
+          <Position>
+            <Name>Кмет на Община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2A53ACA3-9BC1-438C-8F04-496A559FE128.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МИЛЕН ХРИСТОВ ПЕНЧЕВ</Name>
+          <Position>
+            <Name>ДИРЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2A0CF70A-9355-4908-854F-BCB431D527D2.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Милена Николова Чобанова</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C552A287-74A9-422E-84DB-244BD75B490A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МИМА СТОЙКОВА ВАСИЛЕВА</Name>
+          <Position>
+            <Name>ГЛ. ЕКСПЕРТ ФИНАНСОВ КОНТРОЛЬОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>50E08431-EB5B-42E8-AC73-1C8188170CE0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Мими Владиславова Кубатева</Name>
+          <Position>
+            <Name>директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6A3E78D9-562E-485A-AA0B-50F1FBFEC0E9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Митко Филипов Колев</Name>
+          <Position>
+            <Name>началник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>015FD334-3C0E-4245-A525-15FE06B60649.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Михаил Александров Михайлов</Name>
+          <Position>
+            <Name>главен секретар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>78FC8122-A05A-44DD-B813-B71E024966E1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Михаил Манолов Михайлов</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3F061DEF-E3AA-459D-B65D-3BE422E98074.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МЛАДЕН ИВАНОВ ПЕТРОВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>46D45649-6554-4CF7-A9A0-D21651199508.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МОМЧИЛ РАЙЧЕВ ЙОНДРОВ</Name>
+          <Position>
+            <Name>ЧЛЕН НА СД</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E3D0D0C7-E348-40A9-B281-9F1E825ABF35.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Назиф Мустафа Кадир</Name>
+          <Position>
+            <Name>Зам. Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A109DB28-45E7-44F1-892A-5B2AA40B86E5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Назмие Исмаил Люман</Name>
+          <Position>
+            <Name>Заместник кмет РРХД</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1C457D02-0A2D-4A3A-967C-889B29CFB579.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Наско Асенов Михов</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0F14E48F-0F8E-413D-B52A-446AE0DA7B7D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Наско Кирчев Кичуков</Name>
+          <Position>
+            <Name>Зам. Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1079F72C-855D-4337-BBAA-C2E4F28AC898.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Небесна Димитрова Балджийска</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>47F177A9-1279-490F-B994-E579F0BF4D99.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Невзат Ахмед Топал</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1ECAADEB-8B1C-4D12-9632-8BC48D454526.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Никола Георгиев Ликоманов</Name>
+          <Position>
+            <Name>главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5DEDBAE3-915F-4D78-8992-C27309ED5C5B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>НИКОЛАЙ АНГЕЛОВ НИКОЛОВ</Name>
+          <Position>
+            <Name>ПРЕДСЕДАТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E128857E-57E1-4DB0-8FAF-456F47B6D7AD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>НИКОЛАЙ ВЛАДИМИРОВ ГРАДЕВ</Name>
+          <Position>
+            <Name>ОБЩИНСКИ СЪВЕТНИК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>8CC50344-17C9-477B-B40D-B4C544B0C040.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Вълов Трифонов</Name>
+          <Position>
+            <Name>Началник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B8727981-8A59-4E2F-87EF-B2CCFFCEF4C5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Дончев Кънев</Name>
+          <Position>
+            <Name>Кмет на Община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F3539780-02DB-43B2-BBDD-A995313CBEB6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Златанов Димитров</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>AA9BF689-CAD6-4BDB-9694-28D3845BDE65.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Иванов Иванов</Name>
+          <Position>
+            <Name>заместник изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>69CBC181-7E37-4D57-8623-1526E55409F4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Иванов Маджаров</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0965658A-7366-4905-8E0E-21983E05D892.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Лилов Янкулов</Name>
+          <Position>
+            <Name>Ръководител ловно стопанство</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>58E96452-AA70-4918-B804-FED3D9D16799.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Станчев Станчев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E4970D20-38BE-4ED5-A060-F9A249D3E8BE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Стефанов Димов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D015CB24-7533-4FED-9410-9F9697583847.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Стефанов Чобанов</Name>
+          <Position>
+            <Name>Член на Националния съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>31D75B2E-8A78-4F11-B904-9E9A4375677B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Стоянов Кръстев</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>735F4B73-5CE4-4847-97A7-CA9F5186E74D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ниязи Ниязиев Мехмедов</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C92CD9BF-4A6F-482C-A2B0-85DEA187C17C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Нуредин Мусов Кафелов</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>269FD938-8584-4FAF-AE94-E942A41C2931.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Огнян Атанасов Атанасов</Name>
+          <Position>
+            <Name>член</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6D4E7D0B-C6B8-4455-BC04-62CF3D29D7E1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Оля Величкова Бонева</Name>
+          <Position>
+            <Name>началник митническо бюро</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C34FAFAD-073C-42BA-9503-0E55C0AFB861.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ОРЛИН БОРИСОВ ФИЛИПОВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>82168B4E-88C8-4D4D-A5FC-CB100B789121.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ПЕНКО МИХАЙЛОВ МИХАЙЛОВ</Name>
+          <Position>
+            <Name>ОБЩИНСКИ СЪВЕТНИК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>175C83B0-2E59-474C-ACD3-DE9CA4A38573.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Пепа Николаева Калоянова</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>81C1625A-F55A-42E1-9651-1DD4B5A640EA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петко Иванов Ахмаков</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F9A93AC6-F82E-4CA7-A166-2C053C2B2258.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петко Митков Пенков</Name>
+          <Position>
+            <Name>Председател ОбС</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2019285C-538B-4606-B6BD-6CE73615F65F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Валентинов Ковачев</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1BC0C8F4-566E-4172-8A3B-AB4E6FBA70C4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Владимиров Петров</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D54D8CE1-2C5D-4BBC-B409-B08CA634906A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Йорданов Керемедчиев</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FB7F36CF-E988-4002-AA58-E0DBCADB056D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Калинов Сербезов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B0BFAD01-EB27-4DD4-80D8-951E18771F6D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Крумов Паунов</Name>
+          <Position>
+            <Name>кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>80C227A1-EF2A-472A-A504-B900692370C8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Славчев Горновски</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>831312C7-B49A-498B-BC55-A470E011E8BD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Спасов Комитски</Name>
+          <Position>
+            <Name>Председател Общински съвет - Криводол</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>92F68B76-9CB3-4FCF-A3EB-475C498C068B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петър Станев Петров</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>67D6EB3F-405D-4070-8BDD-0AB0A2C25680.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ПЕТЪР ЦВЕТАНОВ ПЕТРОВ</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК-КМЕТ ПРОЕКТИ И ФИНАНСИ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>06B5E994-13F1-4945-ACD4-47B279D44ACE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петя Иванова Василева</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>070ACBD2-C648-4D01-8F0A-DCF60D1E4D08.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Петя Янева Долапчиева</Name>
+          <Position>
+            <Name>Заместник-кмет по хуманитарни дейности</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>CD9A8A9B-EB4E-415D-8685-116B29798A22.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Пламен Андонов Боев</Name>
+          <Position>
+            <Name>Заместник-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5C81E5A5-8466-4998-83CB-4C12978FC699.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>РАДКА ВАСИЛЕВА СТЕФАНОВА</Name>
+          <Position>
+            <Name>ГЛАВЕН АРХИТЕКТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>CAE0B1A8-A471-43DF-B869-1228137C3E44.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Радослав Иванов Балтаджиев</Name>
+          <Position>
+            <Name>Председател Общински съвет Камено</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>DE410491-B9DD-4773-BB2C-CB680967DA67.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>РАДОСЛАВ САБИНОВ РЕВАНСКИ</Name>
+          <Position>
+            <Name>КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BF7C9895-317F-4E67-AB00-5E8D2693D5CD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ралица  Тодорова  Ангелова</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>56DA7789-3ED4-4D67-B407-C7EF6AD3B02D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Рангел Георгиев Матански</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>17CCEB59-7F2B-41E2-B6B9-B816125A0EC6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Робертино Тодоров Маринов</Name>
+          <Position>
+            <Name>Заместник областен управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>42803565-2BEB-46D3-AC67-25A1C46500A9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Росен Иванов Цветков</Name>
+          <Position>
+            <Name>зам. областен управител - Габрово</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9362AA91-8E1C-45D1-A064-D2D353A5D8E2.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Румен Стефанов Павлов</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>753D0F17-4053-4BAD-8968-03EF195A6605.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Самет Мехмед Хасан</Name>
+          <Position>
+            <Name>общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A95BE129-9B91-48A4-A3E7-FDB199DAECFB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светла Бинева Стоянова</Name>
+          <Position>
+            <Name>Заместник кмет на община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9420BB8A-0860-40EF-A4E5-BA3DC6B50178.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светлан Христов Стоев</Name>
+          <Position>
+            <Name>посланик</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>990D60A3-7CD9-4949-B899-AF042486D449.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светослав Иванов Фъсов</Name>
+          <Position>
+            <Name>Главен Архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D7961B81-F394-42ED-8B6D-0C87B8490114.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светослав Огнянов Чолаков</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BB1CB8B2-21FE-4A96-9D3B-2347CC53DCE9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Свилен Шидеров Попов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>8EF6B42F-6C1C-4EEE-BFEF-E6558EE7EBCF.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>СЕБАХТИН МЮМЮН ХАЛИД</Name>
+          <Position>
+            <Name>ДИРЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>14984450-BA4F-472A-AF05-D946A0DD8982.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>СЕЗГИН  БАСРИ  АЛИИБРЯМ</Name>
+          <Position>
+            <Name>КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F6617F1E-E74D-44B0-9C27-E5D5B239B618.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Сергей Кирилов Църнаклийски</Name>
+          <Position>
+            <Name>Изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>F6DB2181-EB3B-4864-B745-68F9F133B5B1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>СИМОНА ПЕТКОВА АНДРЕЕВА</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>32B9B569-20CF-4B2C-B2F8-906472677BF6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Славка Петкова Петкова  - Орманкова</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>419B3CB1-0CCD-4886-8E6D-9E084842498A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Спас Николов Спасков</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>46E19D9A-0F54-417E-89C6-2E0C682DDEC8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Станимир Йотов Петков</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>069814F0-DDD1-4DE0-A409-30D053665FD5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Станимир Кръстев Спасов</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>AA21B51D-BB99-455E-8803-6A50A283939D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Станислав Иванов Владимиров</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E16A63B8-016D-4CB4-8EAF-88BDBB5A2DB4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Станислава Янева Илиева</Name>
+          <Position>
+            <Name>главен секретар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2553830C-1775-45B1-82FB-A65CB26B49A2.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Станчо Борисов Арсов</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>ECB0DCF6-8359-4456-B582-5269AF886AE1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стефан Александров Панталеев</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2B5576BD-A997-4D92-8A0B-8B8F6009C8DB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стефан Кирилов Анастасов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5D0B9751-11C0-4D36-9D05-E51D79C32797.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стефан Кирилов Стефанов</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6AF573C7-7B07-4211-A068-705E0975C266.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стефан Стефанов Кръстев</Name>
+          <Position>
+            <Name>заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2E7BADF2-67EE-4DBD-A607-8C3B17BD75EB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стефан Христов Маринов</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4434BD1A-8F8C-4795-8416-B6D3C07CE720.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стефка Иванова Стаменкова</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>28EBE0A7-C3D4-46D0-939F-1945DA346798.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стилиян Венциславов Балталиев</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>73070D41-0B0A-4D1C-868F-D3541AC8419F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стнислав Иванов Вълканов</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1ADEDD69-568E-4B6D-9F45-B106D921F2B1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стоян Атанасов Кузмов</Name>
+          <Position>
+            <Name>Заместник - кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>90A0E66C-BB78-48DB-AF8D-1D9D915A3A98.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Стоянка Йорданова Камбурова</Name>
+          <Position>
+            <Name>Щабен офицер</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C3737771-979B-4F46-852C-6AAAAAFD5B71.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ТИНКА ПЕТРОВА ПРОДАНОВА</Name>
+          <Position>
+            <Name>домакиня</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>42012E84-CEA8-474C-B917-7EE6BA44325D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Тихомир Йорданов Янакиев</Name>
+          <Position>
+            <Name>Кмет на община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>15D5FFB9-96F2-434C-A7E8-01C98F6E670C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Тияна Лазарова  Димитриева-Николова</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>093EB867-617F-4C9E-93A8-FA279A459454.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ТОДОР АНДРЕЕВ ЕНЕВ</Name>
+          <Position>
+            <Name>ГЛАВЕН АРХИТЕКТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>B5554029-4648-43EB-BCEB-FFFA16270C7B.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Тодор Божидаров Костов</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>58FEBF8D-9661-46AB-A392-477554AC0464.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Тодор Василев Иванов</Name>
+          <Position>
+            <Name>Заместник-кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>741D6718-3727-400D-A3FC-1092BF2490E8.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Тодор Иванов Балабанов</Name>
+          <Position>
+            <Name>Председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E0A08007-CEF4-4E7C-B85B-5888F7828D8D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Трифон Руенов Панчев</Name>
+          <Position>
+            <Name>кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>7CBF4FB2-5637-4205-80A8-09ACC4CF63DE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ТУРХАН  ИСМАИЛ ИБРЯМ</Name>
+          <Position>
+            <Name>ОБЩИНСКИ СЪВЕТНИК</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4D47F8E4-396E-4B16-9C24-165ABA278BEC.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ФИЛИП ЦВЕТКОВ ФИЛИПОВ</Name>
+          <Position>
+            <Name>ГЛАВЕН АРХИТЕКТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3C8B2D48-7482-44DB-9C63-685F31C35FB1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Хараламби Севов Мочев</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E7C6F672-6971-4AB1-A7A5-BCD9CDD0B21A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Хилда Александрова Владимирова</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3EB606FB-7A55-4CB1-B6D2-C3195A21F484.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Христо Вълчанов Вълчанов</Name>
+          <Position>
+            <Name>зам.кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>CCED4BB5-4B0E-4CD4-B02B-D6E70173A1CA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ЦВЕТАН ИЛИЕВ ДАФОВ</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1E6CE4D0-213B-4010-AE75-FF5015712998.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Цветан Костадинов Димитров</Name>
+          <Position>
+            <Name>Кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E93709B4-121F-4344-9658-3981DC1BF461.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ценко Спасов Ценов</Name>
+          <Position>
+            <Name>зам. изпълнителен директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>182ECC14-371D-4A86-A66C-C180E8616A9E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ШЕНДОАН РЕМЗИ ХАЛИТ</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК КМЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>860D6D4B-EEFB-4BAD-8DC3-3F2C9B5A18D4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ЮЛИЯ БОЙКОВА КИСИМОВА - КАМЕНОВА</Name>
+          <Position>
+            <Name>УПРАВИТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0C1B10DB-7C84-4E3C-B2E4-0927D936DB48.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Янчо Груйчев Апостолов</Name>
+          <Position>
+            <Name>Главен Архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>418C87A5-95C8-4A27-AF72-5E9A3EF6AE68.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+      </Institution>
+    </Category>
+    <Category Name="Встъпителни, финални и втори финални декларации">
+      <Institution Name="Встъпителни, финални и втори финални декларации" Show="False">
+        <Person>
+          <Name>АНАТОЛИЙ КИРИЛОВ МЛАДЕНОВ</Name>
+          <Position>
+            <Name>началник РДНСК Софийска област</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>48B344D6-112C-4ED7-BB8B-0EAB2A8D3A80.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Атанас Иванов Медникаров</Name>
+          <Position>
+            <Name>Главен секретар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>5FCFC750-9CAE-49F3-926F-F843D26735CB.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Атанас Иванов Медникаров</Name>
+          <Position>
+            <Name>Главен Секретар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4D5D602C-C907-4335-9D4C-E06EE2CACEAD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Блага Тодорова Динова</Name>
+          <Position>
+            <Name>Главен архитект</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A82F1D10-6DD7-44D7-9FF7-477803EC0DA0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>БОГДАН ДИМИТРОВ ДИМИТРОВ</Name>
+          <Position>
+            <Name>ЗАМЕСТНИК ПРЕДСЕДАТЕЛ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BEFAD059-26AF-4110-8CB2-077ABE85ED69.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Боян Борисов Хаджиев</Name>
+          <Position>
+            <Name>Ръководител на ЗП</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6EDC88C2-BE57-4610-86CD-A154DCD82E36.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Васил Иванов Русинов</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>543BF33A-778A-4BFF-A43A-C38CE258D955.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Василка Петрова Каменова</Name>
+          <Position>
+            <Name>Зам. генерален директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>13B087D4-EB35-42D9-91BC-6026BDEAF70C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Велко Петров Велков</Name>
+          <Position>
+            <Name>командир</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2DCB6212-993A-4BDB-9571-7955297B407C.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Венцислав Цветков Цветанов</Name>
+          <Position>
+            <Name>член на Надзорен съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>28FCFD39-AFB7-4CF4-948F-3EC613FC50FC.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Вилма Петкова Василева-Георгиева</Name>
+          <Position>
+            <Name>заместник-председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>355F29BC-15F8-4786-BD6C-720919960C40.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Георги Гичев Гичев</Name>
+          <Position>
+            <Name>Щабен офицер</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C2E99AA7-3A43-45BD-9B0B-920A1197E796.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Десислав Ангелов Трайков</Name>
+          <Position>
+            <Name>Началник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>2AFBD4EE-F295-40AF-BA89-B0F3889C1913.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димитър Любомиров Овчаров</Name>
+          <Position>
+            <Name>Съветник към Офиса на НАТО в Скопие, РСМ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A07BEB14-56C3-4321-BA66-83C539468465.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Димитър Станимиров Димитров</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>DB576523-1EEE-4FEC-9540-05338CB4DC2D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Добрин Иванов Димитров</Name>
+          <Position>
+            <Name>Заместник-директор, той и началник отдел "КП"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3DC579F8-ED87-497A-818A-589C391D83EE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Елена Владимирова Ангелинина</Name>
+          <Position>
+            <Name>Народен представител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A1238042-4D96-4B6A-A280-786260CF14D0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Елисавета Димитрова Сариева</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9F2BE4D7-C7F0-4DEE-98E1-06DEE9CF6FAD.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Емил Боянов Симеонов</Name>
+          <Position>
+            <Name>Заместник командир</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>73A42677-E62A-4D03-98AC-735B96C66640.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Емилия Илиева Василева</Name>
+          <Position>
+            <Name>Ръководител на проект"Толерантни заедно"BG05M2OP001-3.002-0270-C01</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>87F515B9-CDCD-4D76-AD39-E347F8BEFE97.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Ердинч Исмаил Хайрула</Name>
+          <Position>
+            <Name>Член</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>716992CE-DF52-49B9-8806-932479FFE7EE.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Златина Пламенова Станкова</Name>
+          <Position>
+            <Name>Заместник кмет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>9E010869-F9C4-4060-8207-4C92DA62D605.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Иван Илиев Гълъбов</Name>
+          <Position>
+            <Name>Началник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>7B1B4FCF-FD8A-4FC2-9B2C-EF74D67AADD4.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Йоана Атанасова Захариева-Бояджиева</Name>
+          <Position>
+            <Name>заместник-директор, Борд на директорите, Черноморска банка за търговия и развитие</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D13428EB-5996-4EC1-987F-969288FA1EC1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Красимир Цветанов Бояджиев</Name>
+          <Position>
+            <Name>Член на ДКХ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FBD8F78A-73BE-4D37-B5C8-8159645F90F7.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Красимир Цветанов Бояджиев</Name>
+          <Position>
+            <Name>Член на ДКХ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D2D177D4-1AAD-4179-BA0A-97170E6DA29E.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>КРАСИМИРА Ценкова Николчева</Name>
+          <Position>
+            <Name>Зам.генерален директор той и главен счетоводител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D99739F2-2095-42A5-B583-2EB734BAB68F.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Кремена Сашева Бухчева</Name>
+          <Position>
+            <Name>Главен секретар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>89D59B48-882B-49F6-A260-AE1AF48F1701.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Малина Петрова Панайотова</Name>
+          <Position>
+            <Name>директор дирекция "Информационни системи и моделиране на бизнес процесите"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D2CA99F3-F276-4741-A290-8B6B1C21F6F1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Маноил Борисов Стоянов</Name>
+          <Position>
+            <Name>Началник на митническо бюро</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>705495BE-9ABA-41EF-8845-571519E84A0A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Марио Георгиев Методиев</Name>
+          <Position>
+            <Name>Директор на ТД Югозападна</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>DF436A3F-3F83-42C0-B9DA-A5719D9DEE67.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МАРИЯ АНГЕЛОВА ДИМИТРОВА</Name>
+          <Position>
+            <Name>Ръководител проект "Осигуряване на топъл обяд"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A47D7C8B-8A02-4AC5-9CC2-8A6B04BD99E7.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Марияна Делчева Ликова</Name>
+          <Position>
+            <Name>Общински съветник</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>FDD66BCD-FD95-4CCB-A67F-014B468D8E66.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Меглена Василева Маджарова</Name>
+          <Position>
+            <Name>Член на Съвета на директорите</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A33FFDE4-C0A8-49ED-A09E-490BF75D6025.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>МИРОСЛАВ СВЕТОСЛАВОВ МИЛКОВ</Name>
+          <Position>
+            <Name>ЗАМ.-ДИРЕКТОР</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A2287767-2965-49B4-98C5-ACDCE6E4CCA9.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Момчил Стефанов Неков</Name>
+          <Position>
+            <Name>член на ЕП</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>3E7A3889-E430-478F-9CBD-AF215D1A9724.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Нели Захариева Стоянова</Name>
+          <Position>
+            <Name>Председател на Общински съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>1CB6DF1F-DA1A-401B-817F-ACD73670C2E7.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Николай Василев Белев</Name>
+          <Position>
+            <Name>Управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BF8336C8-6F75-4591-A317-1B5C93E4B1FA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Пламен Станков Делев</Name>
+          <Position>
+            <Name>Извънреден и пълномощен посланик в Катар</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>008FB4F0-E326-44A9-9D8A-D297577D923A.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Румен Любенов Пирончев</Name>
+          <Position>
+            <Name>пенсионер</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>7BF62252-DB77-447A-9FCD-C4472F2B8620.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светлана Маринова Трендафилова</Name>
+          <Position>
+            <Name>зам. областен управител</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>CCCF8494-0CEC-49D7-9016-7350B62F475D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светослав Костадинов Нешев</Name>
+          <Position>
+            <Name>Ст. Експерт / Щабен офицер</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>4A0655C8-D42B-40FD-8DF7-1071CD8CAEE1.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Светослав Николов Иванов</Name>
+          <Position>
+            <Name>Генерален консул</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>8D1CCD36-B2FB-48B5-9485-247C55036ED0.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Селями Бейсим Мустафа</Name>
+          <Position>
+            <Name>Заместник кмет на община</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D791A757-83E4-428A-BD34-2FF4B16F7571.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Симеон Георгиев Симов</Name>
+          <Position>
+            <Name>Председател на Общински съвет</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>C4529E41-4EE8-44EC-B08D-723DFD87A8B5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Станимир Филипов Станков</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BE5253D7-177E-424F-8EC2-25197B839070.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>СТОЯН ДИМИТРОВ ЦАРЕВ</Name>
+          <Position>
+            <Name>Заместник председател</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>0D2017DB-E51A-4413-B763-41560708E7CA.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Тодор Станев Тодоров</Name>
+          <Position>
+            <Name>Директор</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>AF6782EA-768E-4F61-AEBE-0C15C35E781D.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Христина Милчова Семерджиева</Name>
+          <Position>
+            <Name>Директор на дирекция "Административна"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>BDE85834-4D6F-4EA0-AE8D-C02744CFB149.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Христина Христова Велчева</Name>
+          <Position>
+            <Name>Началник на ПК на зам.м-р-предс.ИДП</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>E58950B1-508C-431F-BEFB-BE84863A8CC6.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Цветан Еленков Димитров</Name>
+          <Position>
+            <Name>Нач.на отделение "Концепции, Политики, Доктрини и оперативен анализ"</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>6A0CC6F9-8BE8-4F29-9C92-9444A4387EE5.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>ЦВЕТЕЛИНА МИХОВА ЛАЗАРОВА</Name>
+          <Position>
+            <Name>НАЧАЛНИК НА ПОЛИТИЧЕСКИЯ КАБИНЕТ</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>D8492CB0-A90A-4D67-95E4-46989522DB85.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+        <Person>
+          <Name>Явор Георгиев Митев</Name>
+          <Position>
+            <Name>директор дирекция АТУ, И, ООС и Т</Name>
+            <Declaration>
+              <Sent>True</Sent>
+              <xmlFile>A79AE62E-5A15-4E0D-9052-3A58985CDA81.xml</xmlFile>
+              <Title>Декларация</Title>
+            </Declaration>
+          </Position>
+        </Person>
+      </Institution>
+    </Category>
+    <Category Name="Списъци на лица по чл. 6, ал. 1 от ЗПКОН...">
+      <Institution Name="Списъци на лица по чл. 6, ал. 1 от ЗПКОН..." Show="False">
+		<Person><Name>Неподали ежегодна коригираща декларация</Name><Position><Name>Списък на лица по чл. 6, ал. 1</Name><Declaration><Sent>False</Sent><xmlFile>report_chl46_al1.pdf</xmlFile><Title>Списък</Title></Declaration></Position></Person>
+		<Person><Name>Подали кориг. ежегодни декл. и декл. по чл.37,ал.7</Name><Position><Name>Подали кориг. декл. и декл. чл.37,ал.7</Name><Declaration><Sent>True</Sent><xmlFile>report_chl37_al7.pdf</xmlFile><Title>Списък</Title></Declaration></Position></Person>
+		<Person><Name>Подали кориг. встъп. и финални декл. и декл. по чл.37,ал.7</Name><Position><Name>Подали непълна коригираща декларация</Name><Declaration><Sent>True</Sent><xmlFile>report_chl43_al1.pdf</xmlFile><Title>Списък</Title></Declaration></Position></Person>
+	  </Institution>
+    </Category>
+  </MainCategory>
+</root>
