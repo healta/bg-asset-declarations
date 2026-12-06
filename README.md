@@ -25,7 +25,7 @@ is understood (see [Unknowns](#unknowns-every-value-is-understood)).
 ## Requirements
 
 - Python 3, standard library only (tested with 3.14).
-- About 1.2 GB of disk for the raw declarations (gzipped, one file each) and about 420 MB for the site data.
+- About 1.2 GB of disk for the raw declarations (gzipped, one file each) and about 380 MB for the site data.
 - Reference data for places, from [yurukov/Bulgaria-geocoding](https://github.com/yurukov/Bulgaria-geocoding).
   Copy `municipalities.csv`, `municipalities.geojson`, `provinces.geojson`, `settlements.csv` and
   `settlements_loc.csv` into `data/geo/`.
@@ -34,7 +34,14 @@ The downloaded declarations are untrusted input. Run Python with `-I` (isolated 
 
 ## Running
 
-Each step reads the output of the one before it.
+The built site data (`site/data/`) is in the repository, so a fresh clone can show the site straight away:
+
+```powershell
+python -m http.server 8765 --bind 127.0.0.1 --directory site
+```
+
+Then open http://127.0.0.1:8765/. To rebuild the data from the register, run these steps. Each step reads the
+output of the one before it.
 
 ```powershell
 python -I -X utf8 scripts/fetch.py index       # the folder list and every list.xml index

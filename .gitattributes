@@ -1,0 +1,2 @@
+# Data built by scripts/build.py: stored as is (no line-ending conversion) and not shown in diffs
+site/data/** -text -diff
