@@ -1,5 +1,7 @@
 # Имущество на политиците: Bulgarian asset declarations
 
+**Website: https://healta.github.io/bg-asset-declarations/**
+
 This project downloads every asset and interest declaration from the public register of the Bulgarian
 Anti-Corruption Commission ([register.cacbg.bg](https://register.cacbg.bg/)). It reads every cell of every
 declaration and builds a static website with:
@@ -71,6 +73,7 @@ identifies itself as `bg-asset-declarations/1.0 (public-register archiver)`. A f
 files (filed from 2015 on) takes roughly four hours. `build.py --limit N` builds from the first N files for a quick look.
 
 The site is plain HTML, CSS and JavaScript with no build step. `site/` can be served from any static host.
+Every push to `main` publishes it to GitHub Pages (`.github/workflows/pages.yml`).
 
 ## Layout
 
@@ -83,6 +86,7 @@ The site is plain HTML, CSS and JavaScript with no build step. `site/` can be se
 | `scripts/build.py` | Parses every declaration, computes the measures and outliers, writes `site/data/`. |
 | `scripts/validate.py` | A report on the money cells, `data/validation.md`. |
 | `site/` | The website: `index.html`, `app.js`, `style.css`, and the generated `data/`. |
+| `.github/workflows/pages.yml` | Publishes `site/` to GitHub Pages. |
 | `tests/` | Unit tests for every reader, the table and column rules, and the whole downloaded corpus. |
 
 ## Unknowns: every value is understood

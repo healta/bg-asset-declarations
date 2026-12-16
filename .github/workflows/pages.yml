@@ -1,0 +1,41 @@
+# Publishes site/ to https://healta.github.io/bg-asset-declarations/
+name: Publish the site
+
+# There is no "paths" filter on purpose. GitHub matches it against the first 300 changed files only, and a data
+# update changes thousands of files in data/raw/ before it gets to site/, so the update would not be published.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time. A running one is left to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      # Only site/ is fetched: with the raw declarations the website would be over the 1 GB limit of GitHub Pages.
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: site
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
